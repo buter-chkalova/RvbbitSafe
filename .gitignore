@@ -1,0 +1,22 @@
+# Visual Studio
+.vs/
+*/x64/
+*/Debug/
+*/Release/
+*.user
+*.suo
+*.vcxproj
+*.filters
+
+# Build outputs
+*.sys
+*.exe
+*.dll
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+
+# Dependencies
+packages/
